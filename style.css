@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 900px;
+  background: white;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #0b2c4d;
+  color: white;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #08345f;
+}
+
+button:disabled {
+  background: #aaa;
+}
+
+
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+#roundInfo {
+  font-weight: 700;
+}
+
+#categoryInfo {
+  color: #555;
+}
+
+.right-info {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+#scoreBox {
+  background: #eef2ff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  color: #3f51b5;
+}
+
+
+
+#turnInfo {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 20px 0;
+  color: #0b2c4d;
+}
+
+
+
+.question-text {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 35px;
+}
+
+
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  max-width: 720px;
+  margin: 0 auto 30px;
+}
+
+.options-grid button {
+  padding: 18px;
+  font-size: 18px;
+  background: #f9fafb;
+  border: 2px solid #e0e0e0;
+  border-radius: 14px;
+  color: #333;
+}
+
+.options-grid button:hover {
+  background: #f1f3ff;
+  border-color: #667eea;
+}
+
+
+
+.options-grid button.correct {
+  background: #e6f4ea;
+  border-color: #0f9d58;
+  color: #0f9d58;
+  font-weight: 700;
+}
+
+.options-grid button.wrong {
+  background: #fdecea;
+  border-color: #d93025;
+  color: #d93025;
+  font-weight: 700;
+}
+
+
+
+.next-btn {
+  display: block;
+  margin: 0 auto;
+  padding: 14px 32px;
+  font-size: 18px;
+}
+
+
+
+.info-box {
+  margin-top: 30px;
+  padding: 18px 22px;
+  background: #f8fafc;
+  border-left: 6px solid #0b2c4d;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.info-box.correct {
+  border-color: #0f9d58;
+  color: #0f9d58;
+}
+
+.info-box.wrong {
+  border-color: #d93025;
+  color: #d93025;
+}

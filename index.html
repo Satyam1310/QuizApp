@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Two Player Trivia Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div id="name">
+    <h2>Player Setup</h2>
+    <input id="p1" placeholder="Player 1 Name">
+    <input id="p2" placeholder="Player 2 Name">
+    <button id="startGame">Start Game</button>
+  </div>
+
+  <div id="category" class="hidden">
+    <h2 id="roundText"></h2>
+    <select id="categorySelect"></select>
+    <button id="startRound">Start Round</button>
+  </div>
+
+  <div id="question" class="hidden">
+
+    <div class="top-bar">
+      <div class="left-info">
+        <div id="roundInfo"></div>
+        <div id="categoryInfo"></div>
+      </div>
+
+      <div class="right-info">
+        <div id="questionCount"></div>
+        <div id="scoreBox"></div>
+      </div>
+    </div>
+
+    <div id="turnInfo"></div>
+
+    <h2 id="questionText" class="question-text"></h2>
+
+    <div id="options" class="options-grid"></div>
+
+    <button id="nextBtn" class="next-btn" disabled>
+      Next →
+    </button>
+
+    <div id="result" class="info-box"></div>
+  </div>
+
+  <div id="summary" class="hidden">
+    <h2>Round Complete</h2>
+    <button id="nextRound">Next Round</button>
+    <button id="endGame">End Game</button>
+  </div>
+
+  <div id="final" class="hidden">
+    <h2>Final Result</h2>
+    <p id="finalScores"></p>
+    <h3 id="winner"></h3>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
